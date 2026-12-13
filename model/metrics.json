@@ -1,0 +1,80 @@
+{
+  "best_model": "Logistic Regression",
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.8384,
+      "precision": 0.8354,
+      "recall": 0.9565,
+      "f1": 0.8919,
+      "cv_f1_mean": 0.8699,
+      "confusion_matrix": [
+        [
+          17,
+          13
+        ],
+        [
+          3,
+          66
+        ]
+      ]
+    },
+    "Decision Tree": {
+      "accuracy": 0.8182,
+      "precision": 0.84,
+      "recall": 0.913,
+      "f1": 0.875,
+      "cv_f1_mean": 0.8353,
+      "confusion_matrix": [
+        [
+          18,
+          12
+        ],
+        [
+          6,
+          63
+        ]
+      ]
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "Credit_History",
+      "importance": 1.77
+    },
+    {
+      "feature": "Property_Area",
+      "importance": 0.4353
+    },
+    {
+      "feature": "Dependents",
+      "importance": 0.4096
+    },
+    {
+      "feature": "Married",
+      "importance": 0.2461
+    },
+    {
+      "feature": "Education",
+      "importance": 0.2297
+    },
+    {
+      "feature": "Gender",
+      "importance": 0.1735
+    },
+    {
+      "feature": "LoanAmount",
+      "importance": 0.1536
+    },
+    {
+      "feature": "ApplicantIncome",
+      "importance": 0.1072
+    }
+  ],
+  "dataset": {
+    "total_rows": 491,
+    "train_rows": 392,
+    "test_rows": 99,
+    "approved": 343,
+    "rejected": 148
+  }
+}
